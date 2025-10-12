@@ -12,3 +12,5 @@ $ sh mysite.sh
 - visit http://localhost:3000
 
 
+![alt text](hacke1.png)
+![alt text](hacke2.png)
