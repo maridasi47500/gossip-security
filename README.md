@@ -1,6 +1,6 @@
 # bienvenue dans la rumeur security
 - gossip security :
-
+- des gens font le projet/sport ensemble
 - choisis 1 lieu 
 - 1 autre lieu 
 - choisis des personnes
